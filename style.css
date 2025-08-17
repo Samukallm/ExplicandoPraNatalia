@@ -1,0 +1,77 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ffe0f0, #f0f8ff);
+  color: #333;
+  padding: 5vw;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Título */
+#mensagem {
+  font-size: 2em;
+  margin-bottom: 2vh;
+  transition: all 0.3s ease;
+}
+
+/* Botão */
+#btn {
+  padding: 1em 2em;
+  font-size: 1em;
+  background-color: #ff69b4;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease;
+}
+
+#btn:hover {
+  transform: scale(1.05);
+}
+
+/* Animação quando a cantada aparece */
+#mensagem.cantada {
+  animation: aparecer 1s ease forwards;
+  color: #ff1493;
+  font-weight: bold;
+}
+
+@keyframes aparecer {
+  0% {
+    opacity: 0;
+    transform: scale(0.8) rotate(-5deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+/* Responsivo para celular */
+@media (max-width: 600px) {
+  body {
+    padding: 10vw;
+  }
+
+  #mensagem {
+    font-size: 1.5em;
+  }
+
+  #btn {
+    width: 100%;
+    font-size: 1.1em;
+  }
+}
